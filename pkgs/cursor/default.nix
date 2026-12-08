@@ -6,13 +6,13 @@
 # AppImages rely on host libraries present in the runtime environment
 pkgs.appimageTools.wrapType2 {
   pname = "cursor";
-  version = "3.33.23";
+  version = "3.33.34";
   name = "cursor";
 
   # Fetch AppImage from official Cursor CDN
   src = pkgs.fetchurl {
-    url = "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/linux/x64/Cursor-3.33.23-x86_64.AppImage";
-    sha256 = "394c45a612378a11675b9cd9434c3191631b17342135c20f39a10c8e64ae043c";
+    url = "https://downloads.cursor.com/production/da7d658efea8dca5259143d66fbb2bbf4d289fc2/linux/x64/Cursor-3.33.34-x86_64.AppImage";
+    sha256 = "e46624a2cb909b50d909ffb4b0da720ec618204875b30aed77a010b49a1fc13d";
   };
 
   # Metadata for package introspection and indexing
